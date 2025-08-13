@@ -1,0 +1,83 @@
+# Python cache và file biên dịch
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# SQLite database
+*.db
+instance/*.db
+
+# Cache folder (nếu bạn dùng thư mục cache)
+cache/
+*.cache
+
+# Thư mục logs (nếu có)
+logs/
+*.log
+
+# File config sensitive (nếu bạn có config local riêng)
+config/*.py
+config/*.json
+
+# Thư mục IDE (VSCode)
+.vscode/
+*.code-workspace
+
+# Thư mục PyCharm
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Pipenv
+Pipfile.lock
+
+# Env files
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Migrations
+migrations/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# pytest cache
+.pytest_cache/
+
+# mypy cache
+.mypy_cache/
+
+# celery beat schedule files
+celerybeat-schedule
+
+# macOS files
+.DS_Store
+
+# Thư mục test output tạm
+test-reports/
+
+# File .temp
+**/*.temp.*
+
+# File thử nghiệm
+test/
+tests/
